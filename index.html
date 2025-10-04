@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Dashboard</title>
+  </head>
+  <body class="bg-gray-900 text-gray-100">
+    <div id="root">Loading Weather Dashboard... If this message persists, check the browser console for errors.</div>
+
+    <noscript style="color:#ddd;">This app requires JavaScript. Please enable JavaScript in your browser.</noscript>
+
+    <script>
+      // Early log to detect whether the page loads before module script runs
+      console.log('[diagnostic] index.html loaded — DOM ready', new Date().toISOString())
+    </script>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

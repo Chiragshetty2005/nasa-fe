@@ -1,0 +1,14 @@
+/* Import Leaflet CSS for the map - must come before other rules */
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Custom small theme tweaks */
+.leaflet-container { height: 100%; border-radius: 0.5rem; }
+.card-glass { background: rgba(255,255,255,0.03); backdrop-filter: blur(6px); }
